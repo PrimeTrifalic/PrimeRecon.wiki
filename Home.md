@@ -70,4 +70,4 @@ python3 main.py -h
 
 ## Repository
 
-[PrimeRecon GitHub Repository](https://github.com/PrimeTrifalic/PrimeRecon/tree/main)](https://github.com/PrimeTrifalic/PrimeRecon/tree/main)
+https://github.com/PrimeTrifalic/PrimeRecon/
